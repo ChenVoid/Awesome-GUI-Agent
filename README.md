@@ -54,6 +54,8 @@ GUI Agents represent a rapidly evolving frontier where foundation models (LLMs/V
 
 ## Computer Use Agent 🖥️
 
+* [2612] [TickCUA] [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) [[Code 💻](https://huggingface.co/sungguk/TickCUA-0.2M)] [[Project 🌐](https://sunggukcha.github.io/tickcua/)]
+
 * [2504] [Agent-S2] [Agent S2: A Compositional Generalist-Specialist Framework for Computer Use Agents](https://arxiv.org/abs/2504.00906) [[Code 💻](https://github.com/simular-ai/Agent-S)] [[Project 🌐](https://www.simular.ai/agent-s2)]
 
 * [2504] [GUI-Bee] [GUI-Bee: Align GUI Action Grounding to Novel Environments via Autonomous Exploration](https://arxiv.org/abs/2504.15810)
